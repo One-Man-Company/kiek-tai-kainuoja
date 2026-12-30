@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kiek tai kainuoja?! — 100 neįtikėtinų daiktų viktorina</title>
+  <meta name="description" content="Viktorina „Kiek tai kainuoja?!“ — 100 neįprastų daiktų iš Lietuvos parduotuvių, 5 etapai ir 20 sekundžių spėjimui. Prisijunk vardu ir spėk kainą.">
+  <meta name="theme-color" content="#0b0d15">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ffcb45'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-size='38' font-weight='900' text-anchor='middle' fill='%230b0d15'%3E€%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="landing-body">
+  <main class="landing-wrap">
+    <nav class="landing-nav">
+      <a class="logo" href="index.html" aria-label="Kiek tai kainuoja?!">
+        <span class="logo-mark">€</span>
+        <span><small>Viktorina · 100 daiktų</small>Kiek tai kainuoja?!</span>
+      </a>
+      <span class="chip chip-mint">● Veikia internetu</span>
+    </nav>
+
+    <section class="landing-hero">
+      <div class="hero-copy">
+        <span class="kicker">100 keisčiausių daiktų · 5 etapai · 20 sekundžių</span>
+        <h1>KIEK TAI <span class="gold">KAINUOJA</span><span class="outline">?!</span></h1>
+        <p class="hero-lead">Viktorina, kurioje nereikia išmanymo — reikia gero nosies už kainą. Pamatysi neįtikėtiną daiktą, jo gamintoją ir pardavėją, turėsi 20 sekundžių įrašyti kainą. Kas arčiausiai — gauna 3 taškus, antras — 2, trečias — 1.</p>
+        <div class="hero-stats">
+          <div class="hero-stat"><b>100</b><span>daiktų</span></div>
+          <div class="hero-stat"><b>5</b><span>etapai</span></div>
+          <div class="hero-stat"><b>20 s</b><span>klausimui</span></div>
+          <div class="hero-stat"><b>3-2-1</b><span>taškų sistema</span></div>
+        </div>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary btn-lg" id="scrollJoin">Prisijungti prie žaidimo</button>
+          <a class="btn btn-ghost btn-lg" href="host.html">Organizatoriaus valdymas</a>
+        </div>
+        <div class="hero-note">Prisijungimui reikia tik vardo. Telefonas, planšetė ar kompiuteris — viskas tinka.</div>
+      </div>
+
+      <aside class="landing-side">
+        <div class="card join-card" id="joinCard">
+          <span class="kicker">Žaidėjo įėjimas</span>
+          <h2>Įvesk kambario kodą</h2>
+          <p>Kodą matysi organizatoriaus ekrane arba prie QR kodo. Tada prisijungsi įvedęs vardą.</p>
+          <form id="joinForm" autocomplete="off" novalidate>
+            <label class="field-label" for="roomInput">Kambario kodas</label>
+            <div class="join-row">
+              <input class="input" id="roomInput" name="room" maxlength="4" placeholder="ABCD" autocapitalize="characters" autocomplete="off" spellcheck="false" inputmode="text" aria-describedby="joinError">
+              <button class="btn btn-primary" type="submit" aria-label="Toliau į žaidimą">Toliau →</button>
+            </div>
+            <div class="field-error" id="joinError" role="alert"></div>
+            <div class="join-hint">Neturi kodo? Nuskenuok ekrane esantį QR kodą — jis nuves tiesiai prie vardo įvedimo.</div>
+          </form>
+        </div>
+
+        <div class="host-card">
+          <div>
+            <b>Esi organizatorius?</b>
+            <span>Valdymas telefonu: startas, kitas klausimas, pauzė ir pertraukos.</span>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="host.html">Atidaryti →</a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="how" aria-labelledby="howTitle">
+      <div class="how-head">
+        <h2 id="howTitle">Kaip visas vakaras atrodo?</h2>
+        <p>5 etapai po 20 klausimų. Tarp etapų — pertrauka diskusijoms ir kavai. Organizatorius gali sustabdyti žaidimą bet kuriuo metu.</p>
+      </div>
+      <div class="how-grid">
+        <div class="how-card"><div class="how-num">1</div><b>Prisijunk vardu</b><p>Nuskenuok QR ekrane arba įvesk kambario kodą. Daugiau jokių registracijų.</p></div>
+        <div class="how-card"><div class="how-num">2</div><b>Spėk kainą</b><p>20 sekundžių vienam daiktui. Įrašai kainą eurais — kuo tiksliau, tuo daugiau taškų.</p></div>
+        <div class="how-card"><div class="how-num">3</div><b>3 · 2 · 1 taškai</b><p>Arčiausias spėjimas gauna 3, antras — 2, trečias — 1. Lygūs spėjimai dalijasi vietą.</p></div>
+        <div class="how-card"><div class="how-num">4</div><b>Pamatyk tiesą</b><p>Po kiekvieno klausimo parodome tikrą kainą, pardavėją, šaltinį ir realų kainos ekrano kadrą.</p></div>
+      </div>
+    </section>
+
+    <footer class="landing-foot">
+      <span>100 prekių · kainos ir nuotraukos iš <a href="https://pigu.lt" target="_blank" rel="noopener">pigu.lt</a> ir <a href="https://www.senukai.lt" target="_blank" rel="noopener">senukai.lt</a> · patikrinta 2026-12-30</span>
+      <span>Kainos yra konkrečios dienos momentinės nuotraukos — parduotuvėje jos gali keistis.</span>
+    </footer>
+  </main>
+
+  <script src="js/shared.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

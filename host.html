@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Organizatoriaus valdymas · Kiek tai kainuoja?!</title>
+  <meta name="theme-color" content="#0b0d15">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ffcb45'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-size='38' font-weight='900' text-anchor='middle' fill='%230b0d15'%3E€%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="host-body">
+  <!-- Password gate -->
+  <main class="host-login" id="loginView">
+    <div class="login-card">
+      <a class="logo" href="index.html" aria-label="Kiek tai kainuoja?!">
+        <span class="logo-mark">€</span>
+        <span><small>Organizatoriaus zona</small>Kiek tai kainuoja?!</span>
+      </a>
+      <span class="kicker">Tik organizatoriui</span>
+      <h1>Valdymo pultas</h1>
+      <p>Įvesk slaptažodį, kad galėtum kurti kambarį, paleisti klausimus, stabdyti laiką ir skelbti pertraukas.</p>
+      <form id="loginForm" autocomplete="off" novalidate>
+        <label class="field-label" for="pwInput">Slaptažodis</label>
+        <div class="password-wrap">
+          <input class="input input-lg" id="pwInput" name="password" type="password" autocomplete="current-password" enterkeyhint="go" aria-describedby="pwError">
+          <button class="password-toggle" type="button" id="pwToggle" aria-label="Rodyti arba slėpti slaptažodį">👁</button>
+        </div>
+        <div class="login-error" id="pwError" role="alert"></div>
+        <button class="btn btn-primary btn-lg btn-block" type="submit" id="loginBtn">Prisijungti</button>
+      </form>
+      <div class="login-note">Prisijungimas veikia šioje naršyklės sesijoje. Žaidimo kambarys sukuriamas tik prisijungus.</div>
+      <a class="login-back" href="index.html">← Grįžti į pradžią</a>
+    </div>
+  </main>
+
+  <!-- Organizer console -->
+  <div class="host-app" id="hostApp">
+    <div class="host-shell">
+      <section class="stage-preview" aria-label="Didžiojo ekrano peržiūra">
+        <div class="preview-frame-wrap">
+          <iframe id="screenFrame" title="Didysis ekranas — Kiek tai kainuoja?!" src="about:blank"></iframe>
+        </div>
+        <span class="preview-label"><i></i> Didysis ekranas</span>
+        <a class="btn btn-ghost btn-sm preview-open" id="openScreenLink" target="_blank" rel="noopener">Atidaryti pilname ekrane ↗</a>
+      </section>
+
+      <aside class="control-panel">
+        <div class="cp-top">
+          <a class="logo" href="index.html" aria-label="Kiek tai kainuoja?!">
+            <span class="logo-mark">€</span>
+            <span>Kiek tai kainuoja?!</span>
+          </a>
+          <button type="button" class="cp-logout" id="logoutBtn">Atsijungti</button>
+        </div>
+
+        <div class="room-box">
+          <div class="room-box-top">
+            <span class="room-label">Kambarys žaidėjams</span>
+            <span class="ctrl-live" id="hostLive">LIVE</span>
+          </div>
+          <div class="room-code-xl" id="roomCode">----</div>
+          <div class="btn-row">
+            <button class="btn btn-ghost btn-sm" type="button" id="copyPlayerBtn">Kopijuoti nuorodą</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="openQrBtn">QR kodas</button>
+            <a class="btn btn-ghost btn-sm" id="screenLinkSmall" target="_blank" rel="noopener">Didysis ekranas ↗</a>
+          </div>
+        </div>
+
+        <div class="ctrl-status-card" aria-live="polite">
+          <div class="ctrl-status-top">
+            <span class="ctrl-phase" id="ctrlPhase">LOBY</span>
+            <span class="ctrl-qnum" id="ctrlQnum"></span>
+          </div>
+          <div class="ctrl-question" id="ctrlQuestionBlock"></div>
+          <div class="ctrl-metrics">
+            <div class="ctrl-metric timer" id="ctrlTimerBox"><b id="ctrlTimer">—</b><span>laikas</span></div>
+            <div class="ctrl-metric"><b id="ctrlPlayers">0</b><span>žaidėjai</span></div>
+            <div class="ctrl-metric"><b id="ctrlAnswered">—</b><span>atsakė</span></div>
+          </div>
+          <div class="ctrl-mini-board" id="ctrlMiniBoard"></div>
+        </div>
+
+        <div class="ctrl-actions" id="ctrlActions"></div>
+        <div class="ctrl-hint" id="ctrlHint"></div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- QR modal -->
+  <div class="modal-backdrop" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+    <div class="modal">
+      <h2 id="qrModalTitle">Žaidėjų prisijungimas</h2>
+      <p>Parodyk šį QR ekrane arba telefone — žaidėjai įves tik savo vardą.</p>
+      <div class="qr-card">
+        <div class="qr-caption">Nuskenuok ir prisijunk</div>
+        <div class="qr-image" id="qrModalImage"></div>
+        <div class="qr-code" id="qrModalCode">----</div>
+      </div>
+      <button class="btn btn-primary" type="button" id="qrModalClose">Uždaryti</button>
+    </div>
+  </div>
+
+  <script src="vendor/mqtt.min.js"></script>
+  <script src="vendor/qrcode.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/host.js"></script>
+</body>
+</html>

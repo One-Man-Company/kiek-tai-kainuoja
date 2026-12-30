@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Didysis ekranas · Kiek tai kainuoja?!</title>
+  <meta name="theme-color" content="#0b0d15">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ffcb45'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-size='38' font-weight='900' text-anchor='middle' fill='%230b0d15'%3E€%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="screen-body">
+  <div class="screen-root" id="screenRoot">
+    <header class="screen-header">
+      <a class="logo" href="index.html" aria-label="Kiek tai kainuoja?!">
+        <span class="logo-mark">€</span>
+        <span><small>Viktorina · 100 daiktų</small>Kiek tai kainuoja?!</span>
+      </a>
+      <div class="screen-center">
+        <span class="screen-live" id="screenLive">LIVE</span>
+        <span class="screen-room" id="screenRoom">Kambarys <b>—</b></span>
+        <span class="screen-stagechip" id="screenStageChip"></span>
+      </div>
+      <div class="screen-timer" id="screenTimer" aria-live="off" aria-label="Laikas">
+        <span class="tnum" id="screenTimerNum">20</span>
+        <span class="tlabel">sek.</span>
+      </div>
+    </header>
+
+    <main class="screen-main" id="screenMain">
+      <section class="screen-view" id="viewLobby"></section>
+      <section class="screen-view" id="viewQuestion"></section>
+      <section class="screen-view" id="viewReveal"></section>
+      <section class="screen-view" id="viewBreak"></section>
+      <section class="screen-view" id="viewFinal"></section>
+
+      <div class="screen-overlay waiting show" id="screenWait">
+        <div class="big" id="waitBig">LAUKIAMA ORGANIZATORIAUS</div>
+        <div class="sub" id="waitSub">Ekranas prisijungs automatiškai</div>
+        <form id="screenRoomForm" class="hidden" style="display:flex;gap:8px;margin-top:8px" autocomplete="off" novalidate>
+          <input id="screenRoomInput" maxlength="4" placeholder="ABCD" autocapitalize="characters" spellcheck="false" style="width:150px;text-transform:uppercase;text-align:center;font-family:var(--font-display);font-size:23px;letter-spacing:.12em;padding:12px;border-radius:12px;border:1px solid var(--line-strong);background:#0d101b;color:var(--ink)">
+          <button class="btn btn-primary" type="submit">Atidaryti</button>
+        </form>
+      </div>
+
+      <div class="screen-overlay" id="screenPause">
+        <div class="big">PAUZĖ</div>
+        <div class="sub">Organizatorius sustabdė žaidimą. Netrukus tęsime.</div>
+      </div>
+    </main>
+  </div>
+
+  <script src="vendor/mqtt.min.js"></script>
+  <script src="vendor/qrcode.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/screen.js"></script>
+</body>
+</html>

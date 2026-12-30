@@ -1,0 +1,1804 @@
+{
+ "meta": {
+  "title": "Kiek tai kainuoja?!",
+  "stages": 5,
+  "questions": 100,
+  "perStage": 20,
+  "durationMs": 20000,
+  "currency": "EUR",
+  "sources": [
+   "pigu.lt",
+   "senukai.lt"
+  ],
+  "priceChecked": "2026-12-30"
+ },
+ "questions": [
+  {
+   "id": "pigu:225525028",
+   "name": "Whoopee pagalvėlė",
+   "manufacturer": "Woopie",
+   "seller": "Pro Baltic",
+   "priceCents": 1855,
+   "images": [
+    "assets/products/225525028_1.jpg"
+   ],
+   "proof": "assets/proofs/225525028.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/vakareliu-zaidimai/whoopee-pagalvele-pokstas-juokingas-pokstas-vakarelio-krepsys?id=225525028",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Whoopee pagalvėlė pokštas juokingas pokštas vakarėlio krepšys raudona",
+   "n": 1,
+   "stage": 1,
+   "inStage": 1
+  },
+  {
+   "id": "senukai:1137f",
+   "name": "Lauko sūpynės Patio Tora Black Edition",
+   "manufacturer": "Patio",
+   "seller": "Senukai.lt",
+   "priceCents": 35900,
+   "images": [
+    "assets/products/1137f_1.jpg",
+    "assets/products/1137f_2.jpg"
+   ],
+   "proof": "assets/proofs/1137f.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/lauko-supynes-patio-tora-black-edition-juoda-sp-zalia-sp-175-cm-x-95-cm-x-140-cm/1137f",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Lauko sūpynės Patio Tora Black Edition, juoda sp./žalia sp., 175 cm x 95 cm x 140 cm",
+   "n": 2,
+   "stage": 1,
+   "inStage": 2
+  },
+  {
+   "id": "pigu:116721349",
+   "name": "Išmanusis gyvūnų vandens fontanas",
+   "manufacturer": "Winluk",
+   "seller": "prekesonline",
+   "priceCents": 2599,
+   "images": [
+    "assets/products/116721349_1.jpg",
+    "assets/products/116721349_2.jpg"
+   ],
+   "proof": "assets/proofs/116721349.jpg",
+   "sourceUrl": "https://pigu.lt/lt/dubeneliai-dezes-maistui/ismanusis-naminiu-gyvunu-vandens-fontanas-2l-automatinis?id=116721349",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Išmanusis naminių gyvūnų vandens fontanas 2L automatinis gėrimo dozatorius su filtravimu ir šildymu, skirtas katėms ir šunims, automatinis vandens dubenėlis dubuo",
+   "n": 3,
+   "stage": 1,
+   "inStage": 3
+  },
+  {
+   "id": "senukai:11z1b",
+   "name": "Ledų gaminimo aparatas Ninja CREAMi Deluxe",
+   "manufacturer": "Ninja",
+   "seller": "Senukai.lt",
+   "priceCents": 27790,
+   "images": [
+    "assets/products/11z1b_1.jpg",
+    "assets/products/11z1b_2.jpg"
+   ],
+   "proof": "assets/proofs/11z1b.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/ledu-gaminimo-aparatas-ninja-creami-deluxe-nc502eu/11z1b",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Ledų gaminimo aparatas Ninja CREAMi Deluxe NC502EU",
+   "n": 4,
+   "stage": 1,
+   "inStage": 4
+  },
+  {
+   "id": "pigu:241020581",
+   "name": "Dinozauro kigurumi pižama",
+   "manufacturer": "Nikcorp",
+   "seller": "NIKCORP",
+   "priceCents": 2599,
+   "images": [
+    "assets/products/241020581_1.jpg",
+    "assets/products/241020581_2.jpg"
+   ],
+   "proof": "assets/proofs/241020581.jpg",
+   "sourceUrl": "https://pigu.lt/lt/naktiniai-pizamos-moterims/moteriska-vientisa-pizama-kigurumi-kostiumas-dinozauras-zalias?id=241020581",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Moteriška Vientisa Pižama Kigurumi Kostiumas Dinozauras Žalias 165-175 Cm L, L",
+   "n": 5,
+   "stage": 1,
+   "inStage": 5
+  },
+  {
+   "id": "senukai:tbd7",
+   "name": "Stalo futbolas Garlando F-2",
+   "manufacturer": "Garlando",
+   "seller": "Senukai.lt",
+   "priceCents": 17890,
+   "images": [
+    "assets/products/tbd7_1.jpg",
+    "assets/products/tbd7_2.jpg"
+   ],
+   "proof": "assets/proofs/tbd7.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/stalo-futbolas-garlando-f-2/tbd7",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Stalo futbolas Garlando F-2",
+   "n": 6,
+   "stage": 1,
+   "inStage": 6
+  },
+  {
+   "id": "senukai:12nh4",
+   "name": "Šokinėjimo kamuolys-arklys",
+   "manufacturer": "Neįvardytas",
+   "seller": "Senukai.lt",
+   "priceCents": 2899,
+   "images": [
+    "assets/products/12nh4_1.jpg",
+    "assets/products/12nh4_2.jpg"
+   ],
+   "proof": "assets/proofs/12nh4.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/sokinejimo-kamuolys-arklys-49-cm-pilka-sp/12nh4",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Šokinėjimo kamuolys, arklys, 49 cm, pilka sp.",
+   "n": 7,
+   "stage": 1,
+   "inStage": 7
+  },
+  {
+   "id": "senukai:16w4f",
+   "name": "3D spausdintuvas Creality Halot-R6",
+   "manufacturer": "Creality",
+   "seller": "Senukai.lt",
+   "priceCents": 14190,
+   "images": [
+    "assets/products/16w4f_1.jpg",
+    "assets/products/16w4f_2.jpg"
+   ],
+   "proof": "assets/proofs/16w4f.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/3d-spausdintuvas-creality-halot-r6-23-55-cm-x-23-cm-x-39-55-cm/16w4f",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "3D spausdintuvas Creality Halot-R6, 23.55 cm x 23 cm x 39.55 cm",
+   "n": 8,
+   "stage": 1,
+   "inStage": 8
+  },
+  {
+   "id": "pigu:253233137",
+   "name": "Kaukolės formos ledo kubeliai",
+   "manufacturer": "GKM",
+   "seller": "Marketon",
+   "priceCents": 2949,
+   "images": [
+    "assets/products/253233137_1.jpg",
+    "assets/products/253233137_2.jpg"
+   ],
+   "proof": "assets/proofs/253233137.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/silikonine-ledo-formele-kaukoles-ledo-kubeliai-gerimams?id=253233137",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Silikoninė ledo formelė: kaukolės ledo kubeliai gėrimams",
+   "n": 9,
+   "stage": 1,
+   "inStage": 9
+  },
+  {
+   "id": "pigu:249548907",
+   "name": "Faberge stiliaus papuošalų kiaušinis",
+   "manufacturer": "Danila Gifts",
+   "seller": "danila-souvenirs",
+   "priceCents": 9295,
+   "images": [
+    "assets/products/249548907_1.jpg",
+    "assets/products/249548907_2.jpg"
+   ],
+   "proof": "assets/proofs/249548907.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/faberge-stiliaus-imperatoriskasis-karunavimo-kiausinis-papuosalu-dezute?id=249548907",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Faberge stiliaus imperatoriškasis karūnavimo kiaušinis, papuošalų dėžutė su vežimu",
+   "n": 10,
+   "stage": 1,
+   "inStage": 10
+  },
+  {
+   "id": "pigu:243793016",
+   "name": "Crookes radiometro gaublys",
+   "manufacturer": "Castro Media Ads",
+   "seller": "prekesonline",
+   "priceCents": 4499,
+   "images": [
+    "assets/products/243793016_1.jpg",
+    "assets/products/243793016_2.jpg"
+   ],
+   "proof": "assets/proofs/243793016.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/saules-energija-varomas-crookes-radiometro-gaublys-magicso?id=243793016",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Saulės energija varomas Crookes radiometro gaublys Magicso, 1 vnt.",
+   "n": 11,
+   "stage": 1,
+   "inStage": 11
+  },
+  {
+   "id": "senukai:eeve",
+   "name": "Patefonas Denver VPL-120",
+   "manufacturer": "Denver",
+   "seller": "Senukai.lt",
+   "priceCents": 7999,
+   "images": [
+    "assets/products/eeve_1.jpg",
+    "assets/products/eeve_2.jpg"
+   ],
+   "proof": "assets/proofs/eeve.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/patefonas-denver-vpl-120-black-juoda-sp-2-w/eeve",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Patefonas Denver VPL-120 Black, juoda sp., 2 W",
+   "n": 12,
+   "stage": 1,
+   "inStage": 12
+  },
+  {
+   "id": "pigu:236100191",
+   "name": "Tualeto šepetys „Trump“",
+   "manufacturer": "Original Cup",
+   "seller": "Pro Baltic",
+   "priceCents": 4741,
+   "images": [
+    "assets/products/236100191_1.jpg",
+    "assets/products/236100191_2.jpg"
+   ],
+   "proof": "assets/proofs/236100191.jpg",
+   "sourceUrl": "https://pigu.lt/lt/prekes-namams/vonios-kambario-prekes/vonios-aksesuarai/tualeto-sepetys-trump-padarykite-savo-tualeta-vel?id=236100191",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Tualeto šepetys Trump | Padarykite savo tualetą vėl puikų | Tualeto šepetys Donald Trump | Juokingas tualeto šepetys",
+   "n": 13,
+   "stage": 1,
+   "inStage": 13
+  },
+  {
+   "id": "pigu:35539208",
+   "name": "Milžiniškas savivartis „Wader“",
+   "manufacturer": "Wader",
+   "seller": "EasyShop",
+   "priceCents": 7499,
+   "images": [
+    "assets/products/35539208_1.jpg",
+    "assets/products/35539208_2.jpg"
+   ],
+   "proof": "assets/proofs/35539208.jpg",
+   "sourceUrl": "https://pigu.lt/lt/kudikiams-ir-vaikams/zaislai/zaislai-kudikiams/milziniskas-sunkvezimis-savivartis-wader?id=35539208",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Milžiniškas sunkvežimis - savivartis - WADER",
+   "n": 14,
+   "stage": 1,
+   "inStage": 14
+  },
+  {
+   "id": "pigu:236506016",
+   "name": "Guminė 130 cm gyvatė",
+   "manufacturer": "Keenso",
+   "seller": "KATARATA",
+   "priceCents": 4946,
+   "images": [
+    "assets/products/236506016_1.jpg",
+    "assets/products/236506016_2.jpg"
+   ],
+   "proof": "assets/proofs/236506016.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/vakareliu-zaidimai/keenso-1-vnt-130-cm-ilgio-realistiska?id=236506016",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Keenso 1 vnt. 130 cm ilgio realistiška minkšta guminė gyvatė sodo rekvizitai juokingas pokštas išdaiga žaislas karšti transformacijos modeliai, numatytasis",
+   "n": 15,
+   "stage": 1,
+   "inStage": 15
+  },
+  {
+   "id": "pigu:236495436",
+   "name": "70-ųjų retro perukas",
+   "manufacturer": "Neįvardytas",
+   "seller": "Pro Baltic",
+   "priceCents": 6292,
+   "images": [
+    "assets/products/236495436_1.jpg"
+   ],
+   "proof": "assets/proofs/236495436.jpg",
+   "sourceUrl": "https://pigu.lt/lt/dovanos-sventine-atributika/sventine-atributika/karnavaliniai-kostiumai/70-uju-metu-vyriskas-perukas-retro-sukuosena?id=236495436",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "70-ųjų metų vyriškas perukas retro šukuosena vyriškas hipių perukas disco aprangos kostiumo aksesuaras",
+   "n": 16,
+   "stage": 1,
+   "inStage": 16
+  },
+  {
+   "id": "senukai:11lt6",
+   "name": "Fondiu rinkinys su žvake Homla Mooka",
+   "manufacturer": "Homla",
+   "seller": "Senukai.lt",
+   "priceCents": 5090,
+   "images": [
+    "assets/products/11lt6_1.jpg",
+    "assets/products/11lt6_2.jpg"
+   ],
+   "proof": "assets/proofs/11lt6.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/su-zvake-kaitinamas-fondiu-homla-mooka-213240-27-cm-balta-sp-rusva-sp/11lt6",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Su žvake kaitinamas fondiu Homla Mooka 213240, 27 cm, balta sp./rusva sp.",
+   "n": 17,
+   "stage": 1,
+   "inStage": 17
+  },
+  {
+   "id": "senukai:10bvx",
+   "name": "Paukščių lesyklėlė su kamera Denver BFC-1200",
+   "manufacturer": "Denver",
+   "seller": "Senukai.lt",
+   "priceCents": 6090,
+   "images": [
+    "assets/products/10bvx_1.jpg",
+    "assets/products/10bvx_2.jpg"
+   ],
+   "proof": "assets/proofs/10bvx.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/kamera-su-korpusu-pauksciu-lesyklele-denver-bfc-1200/10bvx",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Kamera su korpusu, paukščių lesyklėlė Denver BFC-1200",
+   "n": 18,
+   "stage": 1,
+   "inStage": 18
+  },
+  {
+   "id": "pigu:83797060",
+   "name": "Saldainių gaudyklė",
+   "manufacturer": "Neįvardytas",
+   "seller": "Kouket",
+   "priceCents": 5590,
+   "images": [
+    "assets/products/83797060_1.jpg",
+    "assets/products/83797060_2.jpg"
+   ],
+   "proof": "assets/proofs/83797060.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/saldainiu-gaudykle-ivairiu-spalvu-1-vnt?id=83797060",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Saldainių gaudyklė, įvairių spalvų, 1 vnt.",
+   "n": 19,
+   "stage": 1,
+   "inStage": 19
+  },
+  {
+   "id": "pigu:38566308",
+   "name": "Robotas dinozauras „Silverlit“",
+   "manufacturer": "Dumel",
+   "seller": "Pigu.lt",
+   "priceCents": 6049,
+   "images": [
+    "assets/products/38566308_1.jpg"
+   ],
+   "proof": "assets/proofs/38566308.jpg",
+   "sourceUrl": "https://pigu.lt/lt/vaikams-ir-kudikiams/zaislai-ir-zaidimai-vaikams/zaislai-berniukams/silverlit-robotas-dinozauras?id=38566308",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "SILVERLIT Robotas Dinozauras",
+   "n": 20,
+   "stage": 1,
+   "inStage": 20
+  },
+  {
+   "id": "pigu:256404019",
+   "name": "Pokštų purškalas „Gnaumore“",
+   "manufacturer": "Gnaumore",
+   "seller": "APrice",
+   "priceCents": 1199,
+   "images": [
+    "assets/products/256404019_1.jpg",
+    "assets/products/256404019_2.jpg"
+   ],
+   "proof": "assets/proofs/256404019.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/gnaumore-kvapnus-pokstu-purskalas-50-ml?id=256404019",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Gnaumore kvapnus pokštų purškalas, 50 ml",
+   "n": 21,
+   "stage": 2,
+   "inStage": 1
+  },
+  {
+   "id": "pigu:249881718",
+   "name": "LED veido kaukė „Ferrli Luméra“",
+   "manufacturer": "Ferrli",
+   "seller": "TradeHouse",
+   "priceCents": 49000,
+   "images": [
+    "assets/products/249881718_1.jpg",
+    "assets/products/249881718_2.jpg"
+   ],
+   "proof": "assets/proofs/249881718.jpg",
+   "sourceUrl": "https://pigu.lt/lt/buitine-technika-ir-elektronika/grozis-sveikata-ir-higiena/veido-prieziuros-prietaisai/ferrli-lumera-sviesos-terapijos-jauninati-led-kauke?id=249881718",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "LED kaukė Ferrli Luméra šviesos terapijos jauninati LED kaukė",
+   "n": 22,
+   "stage": 2,
+   "inStage": 2
+  },
+  {
+   "id": "pigu:262074339",
+   "name": "Milžiniškas teniso kamuoliukas šunims",
+   "manufacturer": "Neįvardytas",
+   "seller": "DecoFlow",
+   "priceCents": 2599,
+   "images": [
+    "assets/products/262074339_1.jpg",
+    "assets/products/262074339_2.jpg"
+   ],
+   "proof": "assets/proofs/262074339.jpg",
+   "sourceUrl": "https://pigu.lt/lt/gyvunu-prekes/sunims/zaislai-sunims/milziniskas-teniso-kamuoliukas-sunims?id=262074339",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Milžiniškas teniso kamuoliukas šunims",
+   "n": 23,
+   "stage": 2,
+   "inStage": 3
+  },
+  {
+   "id": "pigu:56786818",
+   "name": "Interaktyvus pliušinis ponis „FurReal Cinnamon“",
+   "manufacturer": "Hasbro",
+   "seller": "KATARATA",
+   "priceCents": 15599,
+   "images": [
+    "assets/products/56786818_1.jpg",
+    "assets/products/56786818_2.jpg"
+   ],
+   "proof": "assets/proofs/56786818.jpg",
+   "sourceUrl": "https://pigu.lt/lt/minksti-pliusiniai-zaislai/interaktyvus-pliusinis-ponis-furreal-cinnamon?id=56786818",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Interaktyvus pliušinis ponis FurReal Cinnamon",
+   "n": 24,
+   "stage": 2,
+   "inStage": 4
+  },
+  {
+   "id": "pigu:253232952",
+   "name": "Juodo skarabo figūrėlė",
+   "manufacturer": "Puckator",
+   "seller": "Marketon",
+   "priceCents": 2641,
+   "images": [
+    "assets/products/253232952_1.jpg",
+    "assets/products/253232952_2.jpg"
+   ],
+   "proof": "assets/proofs/253232952.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/juodo-skarabo-figurele-75-cm?id=253232952",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Juodo Skarabo figūrėlė, 7,5 cm",
+   "n": 25,
+   "stage": 2,
+   "inStage": 5
+  },
+  {
+   "id": "pigu:250976742",
+   "name": "Pripučiamas 2 m smiginio taikinys",
+   "manufacturer": "Vevor",
+   "seller": "RobotPro",
+   "priceCents": 15100,
+   "images": [
+    "assets/products/250976742_1.jpg",
+    "assets/products/250976742_2.jpg"
+   ],
+   "proof": "assets/proofs/250976742.jpg",
+   "sourceUrl": "https://pigu.lt/lt/sportas-laisvalaikis-turizmas/laisvalaikis/lauko-zaidimai/pripuciamas-futbolo-smiginio-taikinys-200x140x200-cm-milziniskas?id=250976742",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Pripučiamas futbolo smiginio taikinys, 200x140x200 cm, milžiniškas, PVC",
+   "n": 26,
+   "stage": 2,
+   "inStage": 6
+  },
+  {
+   "id": "pigu:5174215",
+   "name": "Milžiniškas hip flask",
+   "manufacturer": "Gadget Master",
+   "seller": "Sempler",
+   "priceCents": 2934,
+   "images": [
+    "assets/products/5174215_1.jpg",
+    "assets/products/5174215_2.jpg"
+   ],
+   "proof": "assets/proofs/5174215.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/milziniskas-hip-flask?id=5174215",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Milžiniškas hip flask",
+   "n": 27,
+   "stage": 2,
+   "inStage": 7
+  },
+  {
+   "id": "senukai:9r8m",
+   "name": "Teleskopas Celestron PowerSeeker 60EQ",
+   "manufacturer": "Celestron",
+   "seller": "Senukai.lt",
+   "priceCents": 12590,
+   "images": [
+    "assets/products/9r8m_1.jpg",
+    "assets/products/9r8m_2.jpg"
+   ],
+   "proof": "assets/proofs/9r8m.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/teleskopas-celestron-powerseeker-60eq-refraktoriai-4-54-kg/9r8m",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Teleskopas Celestron Powerseeker 60EQ, refraktoriai, 4.54 kg",
+   "n": 28,
+   "stage": 2,
+   "inStage": 8
+  },
+  {
+   "id": "pigu:235094611",
+   "name": "Netikri aukso luitai (3 vnt.)",
+   "manufacturer": "Pretyzoom",
+   "seller": "Pro Baltic",
+   "priceCents": 3443,
+   "images": [
+    "assets/products/235094611_1.jpg",
+    "assets/products/235094611_2.jpg"
+   ],
+   "proof": "assets/proofs/235094611.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/vakareliu-zaidimai/pretyzoom-3-vnt-netikras-aukso-luitas-aukso?id=235094611",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Pretyzoom 3 vnt. netikras aukso luitas, aukso luito replika, netikra aukso plyta, aukso luito dekoracijos, tikroviška aukso luito plyta, rekvizitas filmui, naujoviška dovana, pokštas",
+   "n": 29,
+   "stage": 2,
+   "inStage": 9
+  },
+  {
+   "id": "senukai:1039l",
+   "name": "Projektorius Philips NeoPix 100",
+   "manufacturer": "Philips",
+   "seller": "Senukai.lt",
+   "priceCents": 10090,
+   "images": [
+    "assets/products/1039l_1.jpg",
+    "assets/products/1039l_2.jpg"
+   ],
+   "proof": "assets/proofs/1039l.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/projektorius-philips-neopix-100/1039l",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Projektorius Philips NeoPix 100",
+   "n": 30,
+   "stage": 2,
+   "inStage": 10
+  },
+  {
+   "id": "senukai:jts1",
+   "name": "Mikrofonas JBL PBM100",
+   "manufacturer": "JBL",
+   "seller": "Senukai.lt",
+   "priceCents": 3999,
+   "images": [
+    "assets/products/jts1_1.jpg",
+    "assets/products/jts1_2.jpg"
+   ],
+   "proof": "assets/proofs/jts1.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/mikrofonas-jbl-pbm100-juoda-sp/jts1",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Mikrofonas JBL PBM100, juoda sp.",
+   "n": 31,
+   "stage": 2,
+   "inStage": 11
+  },
+  {
+   "id": "senukai:9c2u",
+   "name": "Jogurto gaminimo aparatas Rommelsbacher JG 40",
+   "manufacturer": "Rommelsbacher",
+   "seller": "Senukai.lt",
+   "priceCents": 7990,
+   "images": [
+    "assets/products/9c2u_1.jpg",
+    "assets/products/9c2u_2.jpg"
+   ],
+   "proof": "assets/proofs/9c2u.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/jogurto-gaminimo-aparatas-rommelsbacher-jg-40/9c2u",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Jogurto gaminimo aparatas Rommelsbacher JG 40",
+   "n": 32,
+   "stage": 2,
+   "inStage": 12
+  },
+  {
+   "id": "pigu:224564163",
+   "name": "Kilimėlis į tualetą „Golfas“",
+   "manufacturer": "Neįvardytas",
+   "seller": "KATARATA",
+   "priceCents": 4043,
+   "images": [
+    "assets/products/224564163_1.jpg"
+   ],
+   "proof": "assets/proofs/224564163.jpg",
+   "sourceUrl": "https://pigu.lt/lt/dovanos-dekoracijos-geles/smaikscios-dovanos/kilimelis-i-tualeta-golfas-juokinga-dovana-gimtadienio?id=224564163",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Kilimėlis į tualetą Golfas Juokinga dovana gimtadienio proga tėčiui vyrui broliui vaikinui",
+   "n": 33,
+   "stage": 2,
+   "inStage": 13
+  },
+  {
+   "id": "pigu:129968671",
+   "name": "18 colių „Starburst“ sieninis laikrodis",
+   "manufacturer": "Cuilonggs",
+   "seller": "Vahineura Cq",
+   "priceCents": 7750,
+   "images": [
+    "assets/products/129968671_1.jpg"
+   ],
+   "proof": "assets/proofs/129968671.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalus-laikrodziai/18-coliu-sieninis-laikrodis-viduramziu-stiliaus-starburst?id=129968671",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "18 colių sieninis laikrodis Viduramžių stiliaus Starburst Sunburst Tyli tamsioje naktyje madinga sieninis laikrodis netikęs laikrodis namų dekoras,C",
+   "n": 34,
+   "stage": 2,
+   "inStage": 14
+  },
+  {
+   "id": "pigu:253249262",
+   "name": "Magnetinė Niutono lopšelio svyruoklė",
+   "manufacturer": "Yiwu Yubo Trading",
+   "seller": "Marketon",
+   "priceCents": 4274,
+   "images": [
+    "assets/products/253249262_1.jpg",
+    "assets/products/253249262_2.jpg"
+   ],
+   "proof": "assets/proofs/253249262.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/didele-magnetine-niutono-lopselio-svyruokle?id=253249262",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Didelė magnetinė Niutono lopšelio svyruoklė",
+   "n": 35,
+   "stage": 2,
+   "inStage": 15
+  },
+  {
+   "id": "pigu:241362383",
+   "name": "Milžiniškas pripučiamas flamingas",
+   "manufacturer": "Guangzhou Huifeng",
+   "seller": "Vahineura Cq",
+   "priceCents": 5703,
+   "images": [
+    "assets/products/241362383_1.jpg",
+    "assets/products/241362383_2.jpg"
+   ],
+   "proof": "assets/proofs/241362383.jpg",
+   "sourceUrl": "https://pigu.lt/lt/sportas-laisvalaikis-turizmas/sprto-prekes/plaukimas/plaukimo-lentos-pludurai/milziniskas-pripuciamas-flamingo-baseino-plaukmuo-su-greitais?id=241362383",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Milžiniškas pripučiamas flamingo baseino plaukmuo su greitais vožtuvais, plaustas vasaros vakarėlio dekoravimui ir vaikų žaislai",
+   "n": 36,
+   "stage": 2,
+   "inStage": 16
+  },
+  {
+   "id": "pigu:161936863",
+   "name": "Krištolo karalienės karūna",
+   "manufacturer": "Jeniky Commerce",
+   "seller": "Waspen store",
+   "priceCents": 4332,
+   "images": [
+    "assets/products/161936863_1.jpg",
+    "assets/products/161936863_2.jpg"
+   ],
+   "proof": "assets/proofs/161936863.jpg",
+   "sourceUrl": "https://pigu.lt/lt/kvepalai-kosmetika/plauku-prieziurai/plauku-aksesuarai/juokingos-dovanos-kristolo-karalienes-karuna-tiaros-galvos?id=161936863",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Juokingos dovanos, krištolo karalienės karūna, tiaros galvos juostelė gimtadieniui ir vestuvėms, auksinė",
+   "n": 37,
+   "stage": 2,
+   "inStage": 17
+  },
+  {
+   "id": "senukai:1258p",
+   "name": "Arbaletas KingSport, 68 cm",
+   "manufacturer": "KingSport",
+   "seller": "Senukai.lt",
+   "priceCents": 5290,
+   "images": [
+    "assets/products/1258p_1.jpg",
+    "assets/products/1258p_2.jpg"
+   ],
+   "proof": "assets/proofs/1258p.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/arbaletas-kingsport-68-cm-juoda-sp/1258p",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Arbaletas KingSport, 68 cm Juoda sp.",
+   "n": 38,
+   "stage": 2,
+   "inStage": 18
+  },
+  {
+   "id": "pigu:236340176",
+   "name": "Stalo žaidimas „Monkey See Monkey Poo“",
+   "manufacturer": "Spin Master",
+   "seller": "KATARATA",
+   "priceCents": 4385,
+   "images": [
+    "assets/products/236340176_1.jpg",
+    "assets/products/236340176_2.jpg"
+   ],
+   "proof": "assets/proofs/236340176.jpg",
+   "sourceUrl": "https://pigu.lt/lt/stalo-zaidimai-galvosukiai/monkey-see-monkey-poo-vaikiskas-zaidimas-su?id=236340176",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Monkey See Monkey Poo vaikiškas žaidimas su bananų kvapu, netikromis išmatomis, juokingi žaidimai, sensorinis žaislas, šeimos žaidimai, juokingos dovanos ikimokyklinio amžiaus vaikams nuo 4 metų",
+   "n": 39,
+   "stage": 2,
+   "inStage": 19
+  },
+  {
+   "id": "senukai:hk2t",
+   "name": "Elektrinis šokolado fontanėlis Camry",
+   "manufacturer": "Camry",
+   "seller": "Senukai.lt",
+   "priceCents": 4790,
+   "images": [
+    "assets/products/hk2t_1.jpg",
+    "assets/products/hk2t_2.jpg"
+   ],
+   "proof": "assets/proofs/hk2t.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/elektrinis-sokolado-fontanelis-camry-cr4488-0-65-l/hk2t",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Elektrinis šokolado fontanėlis Camry CR4488, 0.65 l",
+   "n": 40,
+   "stage": 2,
+   "inStage": 20
+  },
+  {
+   "id": "pigu:266037710",
+   "name": "Iššokantis voras staigmenos dėžutėje",
+   "manufacturer": "NIKCORP",
+   "seller": "NIKCORP",
+   "priceCents": 799,
+   "images": [
+    "assets/products/266037710_1.jpg",
+    "assets/products/266037710_2.jpg"
+   ],
+   "proof": "assets/proofs/266037710.jpg",
+   "sourceUrl": "https://pigu.lt/lt/dovanos-dekoracijos-geles/smaikscios-dovanos/issokantis-voras-pokstas-isdaiga-medine-dezute-rinkinys?id=266037710",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Iššokantis voras pokštas išdaiga medinė dėžutė rinkinys 2 vnt. — juokingi suvenyrai",
+   "n": 41,
+   "stage": 3,
+   "inStage": 1
+  },
+  {
+   "id": "pigu:84211740",
+   "name": "Prabangus paauksuotas tualetas",
+   "manufacturer": "Dark Red Brand",
+   "seller": "Harmony Hill's",
+   "priceCents": 116499,
+   "images": [
+    "assets/products/84211740_1.jpg",
+    "assets/products/84211740_2.jpg"
+   ],
+   "proof": "assets/proofs/84211740.jpg",
+   "sourceUrl": "https://pigu.lt/lt/prekes-namams/vonios-kambario-prekes/santechnine-keramika/klozetai/prabangus-paauksuotas-tualetas-dark-red-brand?id=84211740",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Prabangus paauksuotas tualetas Dark Red Brand",
+   "n": 42,
+   "stage": 3,
+   "inStage": 2
+  },
+  {
+   "id": "pigu:38695953",
+   "name": "Kaukolės formos taurė su kulka",
+   "manufacturer": "Gadget Master",
+   "seller": "Dovanų Šalis",
+   "priceCents": 1699,
+   "images": [
+    "assets/products/38695953_1.jpg",
+    "assets/products/38695953_2.jpg"
+   ],
+   "proof": "assets/proofs/38695953.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/kaukoles-formos-taure-su-kulka-340-ml?id=38695953",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Kaukolės formos taurė su kulka, 340 ml",
+   "n": 43,
+   "stage": 3,
+   "inStage": 3
+  },
+  {
+   "id": "senukai:13o40",
+   "name": "Automatinis kačių tualetas Petkit Purobot Max Pro 2",
+   "manufacturer": "Petkit",
+   "seller": "Senukai.lt",
+   "priceCents": 62900,
+   "images": [
+    "assets/products/13o40_1.jpg",
+    "assets/products/13o40_2.jpg"
+   ],
+   "proof": "assets/proofs/13o40.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/automatinis-kaciu-tualetas-petkit-purobot-max-pro-2-balta-sp-uzdaras-ismanusis-65-7-cm-x-53-8-cm-x-60-3-cm/13o40",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Automatinis kačių tualetas Petkit Purobot Max Pro 2, balta sp., uždaras, išmanusis, 65.7 cm x 53.8 cm x 60.3 cm",
+   "n": 44,
+   "stage": 3,
+   "inStage": 4
+  },
+  {
+   "id": "pigu:253237522",
+   "name": "Pikselinis deimantinis kardas",
+   "manufacturer": "Enter-Tom",
+   "seller": "Marketon",
+   "priceCents": 2142,
+   "images": [
+    "assets/products/253237522_1.jpg",
+    "assets/products/253237522_2.jpg"
+   ],
+   "proof": "assets/proofs/253237522.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/pikselio-deimantinis-kardas-dovana-berniukui-su-vieta?id=253237522",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Pikselio deimantinis kardas - dovana berniukui su vieta saldainiui",
+   "n": 45,
+   "stage": 3,
+   "inStage": 5
+  },
+  {
+   "id": "pigu:260816822",
+   "name": "Dyson Airwrap i.d. plaukų formavimo prietaisas",
+   "manufacturer": "Dyson",
+   "seller": "Pigu.lt",
+   "priceCents": 48200,
+   "images": [
+    "assets/products/260816822_1.jpg",
+    "assets/products/260816822_2.jpg"
+   ],
+   "proof": "assets/proofs/260816822.jpg",
+   "sourceUrl": "https://pigu.lt/lt/buitine-technika-ir-elektronika/smulki-technika/plaukams/plauku-tiesinimo-prietaisai/dyson-hs08-airwrap-id-plauku-formavimo-prietaisas?id=260816822",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Plaukų formavimo šukos DYSON HS08 AIRWRAP i.d. plaukų formavimo prietaisas, red velvet/gold",
+   "n": 46,
+   "stage": 3,
+   "inStage": 6
+  },
+  {
+   "id": "senukai:12ppk",
+   "name": "Žaislinių būgnų rinkinys „Music Style Jazz“",
+   "manufacturer": "Music Style",
+   "seller": "Senukai.lt",
+   "priceCents": 2236,
+   "images": [
+    "assets/products/12ppk_1.jpg",
+    "assets/products/12ppk_2.jpg"
+   ],
+   "proof": "assets/proofs/12ppk.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/zaisliniu-bugnu-rinkinys-music-style-jazz/12ppk",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Žaislinių būgnų rinkinys Music Style Jazz",
+   "n": 47,
+   "stage": 3,
+   "inStage": 7
+  },
+  {
+   "id": "senukai:nbnj",
+   "name": "Paspirtukas Spokey Noise",
+   "manufacturer": "Spokey",
+   "seller": "Senukai.lt",
+   "priceCents": 13690,
+   "images": [
+    "assets/products/nbnj_1.jpg",
+    "assets/products/nbnj_2.jpg"
+   ],
+   "proof": "assets/proofs/nbnj.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/paspirtukas-spokey-noise-juoda-sp-oranzine-sp/nbnj",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Paspirtukas Spokey Noise, juoda sp./oranžinė sp.",
+   "n": 48,
+   "stage": 3,
+   "inStage": 8
+  },
+  {
+   "id": "pigu:259640842",
+   "name": "Neatidaroma dėžutė su varžtais",
+   "manufacturer": "Olkieqz",
+   "seller": "Pro Baltic",
+   "priceCents": 3401,
+   "images": [
+    "assets/products/259640842_1.jpg",
+    "assets/products/259640842_2.jpg"
+   ],
+   "proof": "assets/proofs/259640842.jpg",
+   "sourceUrl": "https://pigu.lt/lt/dovanos-sventine-atributika/sventine-atributika/dovanu-pakavimo-priemones/dezute-su-varztais-netiketa-dovana-ir-dekoracija?id=259640842",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Dėžutė su varžtais – netikėta dovana",
+   "n": 49,
+   "stage": 3,
+   "inStage": 9
+  },
+  {
+   "id": "senukai:lt42",
+   "name": "Planetariumas Levenhuk LabZZ Astroplanetarium",
+   "manufacturer": "Levenhuk",
+   "seller": "Senukai.lt",
+   "priceCents": 12190,
+   "images": [
+    "assets/products/lt42_1.jpg",
+    "assets/products/lt42_2.jpg"
+   ],
+   "proof": "assets/proofs/lt42.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/interaktyvus-zaislas-levenhuk-labzz-astroplanetarium-78766-balta-sp/lt42",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Interaktyvus žaislas Levenhuk LabZZ Astroplanetarium 78766, balta sp.",
+   "n": 50,
+   "stage": 3,
+   "inStage": 10
+  },
+  {
+   "id": "pigu:228200528",
+   "name": "Šlepetės-žuvys „Upėtakiai“",
+   "manufacturer": "Diabolical Gift People",
+   "seller": "Marketon",
+   "priceCents": 3423,
+   "images": [
+    "assets/products/228200528_1.jpg"
+   ],
+   "proof": "assets/proofs/228200528.jpg",
+   "sourceUrl": "https://pigu.lt/lt/dovanos-dekoracijos-geles/smaikscios-dovanos/slepetes-zuvys-upetakiai-dydis-l-baseino-vyriskos?id=228200528",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Šlepetės žuvys upėtakiai, dydis L, baseino, vyriškos, moteriškos, juokingos",
+   "n": 51,
+   "stage": 3,
+   "inStage": 11
+  },
+  {
+   "id": "pigu:257812487",
+   "name": "„Nerf“ milžiniškas kiaušinis su 5 staigmenomis",
+   "manufacturer": "Hasbro",
+   "seller": "Marketon",
+   "priceCents": 11741,
+   "images": [
+    "assets/products/257812487_1.jpg"
+   ],
+   "proof": "assets/proofs/257812487.jpg",
+   "sourceUrl": "https://pigu.lt/lt/vaikams-ir-kudikiams/zaislai-ir-zaidimai-vaikams/zaislai-berniukams/nerf-milziniskas-kiausinis-su-5-siurprizais-nuo?id=257812487",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Nerf Milžiniškas Kiaušinis su 5 Siurprizais, Nuo 6 Metų",
+   "n": 52,
+   "stage": 3,
+   "inStage": 12
+  },
+  {
+   "id": "senukai:13aci",
+   "name": "Sodo nykštukas Mondex Lari",
+   "manufacturer": "Mondex",
+   "seller": "Senukai.lt",
+   "priceCents": 3790,
+   "images": [
+    "assets/products/13aci_1.jpg",
+    "assets/products/13aci_2.jpg"
+   ],
+   "proof": "assets/proofs/13aci.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/sodo-dekoracija-nykstukas-mondex-lari-htow6214-25-cm-x-19-5-cm-x-52-5-cm-pilka-sp/13aci",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Sodo dekoracija \"Nykštukas\" Mondex Lari HTOW6214, 25 cm x 19.5 cm x 52.5 cm, pilka sp.",
+   "n": 53,
+   "stage": 3,
+   "inStage": 13
+  },
+  {
+   "id": "pigu:233281028",
+   "name": "Medinė USB elektros šoko dėžutė",
+   "manufacturer": "Neįvardytas",
+   "seller": "KATARATA",
+   "priceCents": 8289,
+   "images": [
+    "assets/products/233281028_1.jpg",
+    "assets/products/233281028_2.jpg"
+   ],
+   "proof": "assets/proofs/233281028.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/vakareliu-zaidimai/medine-usb-elektronine-dezute-mielas-tigras-juokingas?id=233281028",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Medinė Usb elektroninė dėžutė mielas tigras juokingas interaktyvus streso mažinimo žaislas neliečiamas pokštas stalo dekoracija",
+   "n": 54,
+   "stage": 3,
+   "inStage": 14
+  },
+  {
+   "id": "senukai:lbn9",
+   "name": "Elektrinė čirvinių blynų keptuvė Standart",
+   "manufacturer": "Standart",
+   "seller": "Senukai.lt",
+   "priceCents": 3950,
+   "images": [
+    "assets/products/lbn9_1.jpg",
+    "assets/products/lbn9_2.jpg"
+   ],
+   "proof": "assets/proofs/lbn9.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/elektrine-cirviniu-blynu-keptuve-standart-zm-511b-1200-w/lbn9",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Elektrinė čirvinių blynų keptuvė Standart ZM-511B, 1200 W",
+   "n": 55,
+   "stage": 3,
+   "inStage": 15
+  },
+  {
+   "id": "pigu:224147218",
+   "name": "Valentino Panettone su šokoladu",
+   "manufacturer": "Valentino",
+   "seller": "Pro Baltic",
+   "priceCents": 7530,
+   "images": [
+    "assets/products/224147218_1.jpg"
+   ],
+   "proof": "assets/proofs/224147218.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/valentino-panettone-su-sokoladu-elegantiska-dovana-nepamirstamas?id=224147218",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Valentino Panettone su šokoladu, elegantiška dovana, nepamirštamas skonis, skardinėje",
+   "n": 56,
+   "stage": 3,
+   "inStage": 16
+  },
+  {
+   "id": "pigu:245445631",
+   "name": "Anatominis širdies modelis",
+   "manufacturer": "Castro Media Ads",
+   "seller": "prekesonline",
+   "priceCents": 3999,
+   "images": [
+    "assets/products/245445631_1.jpg",
+    "assets/products/245445631_2.jpg"
+   ],
+   "proof": "assets/proofs/245445631.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/sirdies-modelis-magicso-1-vnt?id=245445631",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Širdies modelis Magicso, 1 vnt.",
+   "n": 57,
+   "stage": 3,
+   "inStage": 17
+  },
+  {
+   "id": "pigu:251692995",
+   "name": "„Star Wars“ Stormtrooper sausainių stiklainis",
+   "manufacturer": "Thumbs Up",
+   "seller": "StoreXO",
+   "priceCents": 6559,
+   "images": [
+    "assets/products/251692995_1.jpg",
+    "assets/products/251692995_2.jpg"
+   ],
+   "proof": "assets/proofs/251692995.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/zvaigzdziu-karai-sausainiu-stiklainis-arba-miskas-stiklainyje?id=251692995",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Žvaigždžių karai - sausainių stiklainis arba miškas stiklainyje Stormtrooperis GadŻEt dekoracijos thumbsUp!",
+   "n": 58,
+   "stage": 3,
+   "inStage": 18
+  },
+  {
+   "id": "pigu:270545540",
+   "name": "LED naktinis šviestuvas „Creeper“",
+   "manufacturer": "Paladone",
+   "seller": "Hot Plate, MB",
+   "priceCents": 3999,
+   "images": [
+    "assets/products/270545540_1.jpg",
+    "assets/products/270545540_2.jpg"
+   ],
+   "proof": "assets/proofs/270545540.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/led-naktinis-sviestuvas-creeper-11-cm-zalias?id=270545540",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "LED naktinis šviestuvas Creeper, 11 cm, žalias",
+   "n": 59,
+   "stage": 3,
+   "inStage": 19
+  },
+  {
+   "id": "pigu:253257782",
+   "name": "Figūrėlė „Svetimkūnis su jungtuku“",
+   "manufacturer": "Sports Linque Technologie",
+   "seller": "Marketon",
+   "priceCents": 4296,
+   "images": [
+    "assets/products/253257782_1.jpg",
+    "assets/products/253257782_2.jpg"
+   ],
+   "proof": "assets/proofs/253257782.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/figurele-svetimkunis-su-jungtuku-17-cm-juokinga?id=253257782",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Figurėlė \"svetimkūnis su jungtuku\" 17 cm - Juokinga dovana",
+   "n": 60,
+   "stage": 3,
+   "inStage": 20
+  },
+  {
+   "id": "pigu:250640572",
+   "name": "Dirbtiniai dantys „Snappy Gums“",
+   "manufacturer": "Widmann",
+   "seller": "Pigu.lt",
+   "priceCents": 359,
+   "images": [
+    "assets/products/250640572_1.jpg"
+   ],
+   "proof": "assets/proofs/250640572.jpg",
+   "sourceUrl": "https://pigu.lt/lt/dovanos-sventine-atributika/sventine-atributika/karnavaliniai-kostiumai/dirbtiniai-dantys-pokstas-widmann?id=250640572",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Dirbtiniai dantys, Pokštas, Widmann",
+   "n": 61,
+   "stage": 4,
+   "inStage": 1
+  },
+  {
+   "id": "senukai:178ee",
+   "name": "Automobilio stogo palapinė KingCamp Boundless X1",
+   "manufacturer": "KingCamp",
+   "seller": "Senukai.lt",
+   "priceCents": 199900,
+   "images": [
+    "assets/products/178ee_1.jpg",
+    "assets/products/178ee_2.jpg"
+   ],
+   "proof": "assets/proofs/178ee.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/automobilio-stogo-palapine-kingcamp-boundless-x1-215-cm-x-130-cm-x-105-cm/178ee",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Automobilio stogo palapinė KingCamp Boundless X1, 215 cm x 130 cm x 105 cm",
+   "n": 62,
+   "stage": 4,
+   "inStage": 2
+  },
+  {
+   "id": "senukai:l8ji",
+   "name": "Vaikiška ukulėlė EcoToys",
+   "manufacturer": "EcoToys",
+   "seller": "Senukai.lt",
+   "priceCents": 2029,
+   "images": [
+    "assets/products/l8ji_1.jpg",
+    "assets/products/l8ji_2.jpg"
+   ],
+   "proof": "assets/proofs/l8ji.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/vaikiska-ukulele-ecotoys-ukulele-msp2174/l8ji",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Vaikiška ukulėlė EcoToys Ukulele MSP2174",
+   "n": 63,
+   "stage": 4,
+   "inStage": 3
+  },
+  {
+   "id": "pigu:212142459",
+   "name": "Pripučiamas batutas „Vevor“, 340 cm",
+   "manufacturer": "Vevor",
+   "seller": "Dryland Tech",
+   "priceCents": 28625,
+   "images": [
+    "assets/products/212142459_1.jpg",
+    "assets/products/212142459_2.jpg"
+   ],
+   "proof": "assets/proofs/212142459.jpg",
+   "sourceUrl": "https://pigu.lt/lt/sportas-laisvalaikis-turizmas/laisvalaikis/pripuciami-baldai-ir-zaislai/pripuciamas-batutas-340-cm-ivairiu-spalvu?id=212142459",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Pripučiamas batutas, 340 cm, įvairių spalvų",
+   "n": 64,
+   "stage": 4,
+   "inStage": 4
+  },
+  {
+   "id": "pigu:249549322",
+   "name": "Levo Tolstojaus biustas",
+   "manufacturer": "Danila Gifts",
+   "seller": "danila-souvenirs",
+   "priceCents": 2695,
+   "images": [
+    "assets/products/249549322_1.jpg"
+   ],
+   "proof": "assets/proofs/249549322.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/biustas-levo-tolstojaus-statulele-145-cm?id=249549322",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Biustas, Levo Tolstojaus statulėlė 14,5 cm",
+   "n": 65,
+   "stage": 4,
+   "inStage": 5
+  },
+  {
+   "id": "senukai:14myr",
+   "name": "Dronas DJI Neo 2",
+   "manufacturer": "DJI",
+   "seller": "Senukai.lt",
+   "priceCents": 26900,
+   "images": [
+    "assets/products/14myr_1.jpg",
+    "assets/products/14myr_2.jpg"
+   ],
+   "proof": "assets/proofs/14myr.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/dronas-dji-neo-2/14myr",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Dronas DJI Neo 2",
+   "n": 66,
+   "stage": 4,
+   "inStage": 6
+  },
+  {
+   "id": "senukai:qmph",
+   "name": "Vabzdžių namelis Garden&Fun",
+   "manufacturer": "Garden&Fun",
+   "seller": "Senukai.lt",
+   "priceCents": 2769,
+   "images": [
+    "assets/products/qmph_1.jpg"
+   ],
+   "proof": "assets/proofs/qmph.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/vabzdziu-namelis-garden-fun-gf-12936-22-cm-x-19-cm/qmph",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Vabzdžių namelis Garden&Fun GF-12936, 22 cm x 19 cm",
+   "n": 67,
+   "stage": 4,
+   "inStage": 7
+  },
+  {
+   "id": "pigu:106092867",
+   "name": "Sėdmaišis „Qubo Daddy Rabbit“",
+   "manufacturer": "Qubo",
+   "seller": "Pigu.lt",
+   "priceCents": 17500,
+   "images": [
+    "assets/products/106092867_1.jpg",
+    "assets/products/106092867_2.jpg"
+   ],
+   "proof": "assets/proofs/106092867.jpg",
+   "sourceUrl": "https://pigu.lt/lt/sedmaisiai-ir-pufai/sedmaisis-qubo-daddy-rabbit-bubblegum-feel-fit?id=106092867",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Sėdmaišis Qubo Daddy Rabbit Bubblegum FEEL FIT didelis ergonomiškas poilsio krėslas",
+   "n": 68,
+   "stage": 4,
+   "inStage": 8
+  },
+  {
+   "id": "pigu:253253187",
+   "name": "Kojinės „Paduok man vyno“",
+   "manufacturer": "ePrezenty",
+   "seller": "Marketon",
+   "priceCents": 2872,
+   "images": [
+    "assets/products/253253187_1.jpg",
+    "assets/products/253253187_2.jpg"
+   ],
+   "proof": "assets/proofs/253253187.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/juokingos-moteriskos-kojines-paduok-man-vyno-35?id=253253187",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Juokingos moteriškos kojinės \"paduok man vyno\" 35-40 dydis",
+   "n": 69,
+   "stage": 4,
+   "inStage": 9
+  },
+  {
+   "id": "senukai:k77h",
+   "name": "Balansavimo juosta Gibbon Classicline",
+   "manufacturer": "Gibbon",
+   "seller": "Senukai.lt",
+   "priceCents": 12290,
+   "images": [
+    "assets/products/k77h_1.jpg",
+    "assets/products/k77h_2.jpg"
+   ],
+   "proof": "assets/proofs/k77h.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/balansavimo-juosta-gibbon-classicline-2500-cm/k77h",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Balansavimo juosta Gibbon Classicline, 2500 cm",
+   "n": 70,
+   "stage": 4,
+   "inStage": 10
+  },
+  {
+   "id": "pigu:233502733",
+   "name": "Netikras 20 000 € laimėjimo bilietas",
+   "manufacturer": "Nozham",
+   "seller": "KATARATA",
+   "priceCents": 3225,
+   "images": [
+    "assets/products/233502733_1.jpg",
+    "assets/products/233502733_2.jpg"
+   ],
+   "proof": "assets/proofs/233502733.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/vakareliu-zaidimai/nozham-x5-netikras-bilietas-nutrinimui-laimetojas-20000?id=233502733",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Nozham X5 netikras bilietas nutrinimui, laimėtojas, €20,000 - juokingas pokštas ir originali išdaiga",
+   "n": 71,
+   "stage": 4,
+   "inStage": 11
+  },
+  {
+   "id": "senukai:owed",
+   "name": "Akvariumas Zolux Clear Aqua Kit, 32 l",
+   "manufacturer": "Zolux",
+   "seller": "Senukai.lt",
+   "priceCents": 9990,
+   "images": [
+    "assets/products/owed_1.jpg",
+    "assets/products/owed_2.jpg"
+   ],
+   "proof": "assets/proofs/owed.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/akvariumas-zolux-clear-aqua-kit-309020-skaidri-sp-su-iranga-32-l/owed",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Akvariumas Zolux Clear Aqua Kit 309020, skaidri sp., su įranga, 32 l",
+   "n": 72,
+   "stage": 4,
+   "inStage": 12
+  },
+  {
+   "id": "pigu:66434124",
+   "name": "Magnetinis LED gaublys-šviestuvas",
+   "manufacturer": "Neįvardytas",
+   "seller": "Terra",
+   "priceCents": 3499,
+   "images": [
+    "assets/products/66434124_1.jpg",
+    "assets/products/66434124_2.jpg"
+   ],
+   "proof": "assets/proofs/66434124.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/interaktyvus-magnetinis-led-gaublys-sviestuvas?id=66434124",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Interaktyvus magnetinis LED gaublys-šviestuvas",
+   "n": 73,
+   "stage": 4,
+   "inStage": 13
+  },
+  {
+   "id": "pigu:115056900",
+   "name": "Išmanusis robotas šuniukas",
+   "manufacturer": "Neįvardytas",
+   "seller": "Rensyn, MB",
+   "priceCents": 9949,
+   "images": [
+    "assets/products/115056900_1.jpg",
+    "assets/products/115056900_2.jpg"
+   ],
+   "proof": "assets/proofs/115056900.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/protingas-triuku-robotas-suo-dainuojantis-ir-sokantis?id=115056900",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Išmanusis robotas šuniukas, mėlyna",
+   "n": 74,
+   "stage": 4,
+   "inStage": 14
+  },
+  {
+   "id": "pigu:18961975",
+   "name": "Milžiniškas matematikos puodelis",
+   "manufacturer": "Handlosfera",
+   "seller": "EasyShop",
+   "priceCents": 3899,
+   "images": [
+    "assets/products/18961975_1.jpg",
+    "assets/products/18961975_2.jpg"
+   ],
+   "proof": "assets/proofs/18961975.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/bokalai-ir-puodeliai/didelis-puodelis-matematika-900-ml?id=18961975",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Milžiniškas matematikos puodelis",
+   "n": 75,
+   "stage": 4,
+   "inStage": 15
+  },
+  {
+   "id": "senukai:ae4r",
+   "name": "Masažuoklis Beurer MG 151",
+   "manufacturer": "Beurer",
+   "seller": "Senukai.lt",
+   "priceCents": 8090,
+   "images": [
+    "assets/products/ae4r_1.jpg",
+    "assets/products/ae4r_2.jpg"
+   ],
+   "proof": "assets/proofs/ae4r.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/masazuoklis-beurer-mg-151-24-w-juoda-sp-raudona-sp/ae4r",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Masažuoklis Beurer MG 151, 24 W, juoda sp./raudona sp.",
+   "n": 76,
+   "stage": 4,
+   "inStage": 16
+  },
+  {
+   "id": "pigu:253256527",
+   "name": "Figūrka „Skeletas ant unitazo“",
+   "manufacturer": "Sports Linque Technologie",
+   "seller": "Marketon",
+   "priceCents": 3959,
+   "images": [
+    "assets/products/253256527_1.jpg",
+    "assets/products/253256527_2.jpg"
+   ],
+   "proof": "assets/proofs/253256527.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/figurka-skeletas-ant-unitazo-juokinga-dovana-ar?id=253256527",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Figurka \"skeletas ant unitazo\" - Juokinga dovana ar dekoracija",
+   "n": 77,
+   "stage": 4,
+   "inStage": 17
+  },
+  {
+   "id": "pigu:271460385",
+   "name": "Magnetinis levituojantis astronautas",
+   "manufacturer": "Portigo",
+   "seller": "Vienis, MB",
+   "priceCents": 6495,
+   "images": [
+    "assets/products/271460385_1.jpg",
+    "assets/products/271460385_2.jpg"
+   ],
+   "proof": "assets/proofs/271460385.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/magnetinis-levituojantis-astronautas-su-led-sviesomis-360?id=271460385",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Magnetinis levituojantis astronautas su LED šviesomis, 360° sukasi – šiuolaikinė technologija dovanoms vyrams, tėvams,",
+   "n": 78,
+   "stage": 4,
+   "inStage": 18
+  },
+  {
+   "id": "senukai:13l6c",
+   "name": "Stalinis lavos šviestuvas Reality Vesuv",
+   "manufacturer": "Reality",
+   "seller": "Senukai.lt",
+   "priceCents": 5190,
+   "images": [
+    "assets/products/13l6c_1.jpg",
+    "assets/products/13l6c_2.jpg"
+   ],
+   "proof": "assets/proofs/13l6c.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/stalinis-lavos-sviestuvas-reality-vesuv-led-2w-skaidri-sp-pilka-sp/13l6c",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Stalinis Lavos šviestuvas Reality Vesuv, LED, 2W, skaidri sp./pilka sp.",
+   "n": 79,
+   "stage": 4,
+   "inStage": 19
+  },
+  {
+   "id": "pigu:223711928",
+   "name": "Didžiulis graviruotas kočėlas",
+   "manufacturer": "Neįvardytas",
+   "seller": "Marketon",
+   "priceCents": 6051,
+   "images": [
+    "assets/products/223711928_1.jpg"
+   ],
+   "proof": "assets/proofs/223711928.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/didelis-graviruotas-kocelas-teslai-snaiges-dovanu-suvenyras?id=223711928",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Didelis graviruotas kočėlas tešlai Snaigės Dovanų suvenyras",
+   "n": 80,
+   "stage": 4,
+   "inStage": 20
+  },
+  {
+   "id": "senukai:y6bz",
+   "name": "Lūpinė armonikėlė Bee",
+   "manufacturer": "Bee",
+   "seller": "Senukai.lt",
+   "priceCents": 549,
+   "images": [
+    "assets/products/y6bz_1.jpg",
+    "assets/products/y6bz_2.jpg"
+   ],
+   "proof": "assets/proofs/y6bz.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/lupine-armonikele-bee-in0126/y6bz",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Lūpinė armonikėlė Bee IN0126",
+   "n": 81,
+   "stage": 5,
+   "inStage": 1
+  },
+  {
+   "id": "senukai:tgnc",
+   "name": "Picos krosnelė GrillSymbol Pizzo",
+   "manufacturer": "GrillSymbol",
+   "seller": "Senukai.lt",
+   "priceCents": 135900,
+   "images": [
+    "assets/products/tgnc_1.jpg",
+    "assets/products/tgnc_2.jpg"
+   ],
+   "proof": "assets/proofs/tgnc.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/picos-krosnele-grillsymbol-pizzo-nerudijanciojo-plieno-sp-pilka-sp-81-cm/tgnc",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Picos krosnelė GrillSymbol Pizzo, nerūdijančiojo plieno sp./pilka sp., 81 cm",
+   "n": 82,
+   "stage": 5,
+   "inStage": 2
+  },
+  {
+   "id": "pigu:5174005",
+   "name": "Knyga-seifas",
+   "manufacturer": "Alex Capital",
+   "seller": "Dovanų Šalis",
+   "priceCents": 2399,
+   "images": [
+    "assets/products/5174005_1.jpg",
+    "assets/products/5174005_2.jpg"
+   ],
+   "proof": "assets/proofs/5174005.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/knyga-seifas?id=5174005",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Knygų seifas",
+   "n": 83,
+   "stage": 5,
+   "inStage": 3
+  },
+  {
+   "id": "senukai:w2z5",
+   "name": "Automobilinis šaldytuvas Anker EverFrost 33 l",
+   "manufacturer": "Anker",
+   "seller": "Senukai.lt",
+   "priceCents": 74900,
+   "images": [
+    "assets/products/w2z5_1.jpg",
+    "assets/products/w2z5_2.jpg"
+   ],
+   "proof": "assets/proofs/w2z5.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/automobilinis-saldytuvas-anker-everfrost-33-l/w2z5",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Automobilinis šaldytuvas Anker EverFrost, 33 l",
+   "n": 84,
+   "stage": 5,
+   "inStage": 4
+  },
+  {
+   "id": "pigu:234899756",
+   "name": "Pokštų pagalvėlė „Retro Fart Gag“",
+   "manufacturer": "Rasehorn",
+   "seller": "Marketon",
+   "priceCents": 2505,
+   "images": [
+    "assets/products/234899756_1.jpg",
+    "assets/products/234899756_2.jpg"
+   ],
+   "proof": "assets/proofs/234899756.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/vakareliu-zaidimai/k-toys-pagalvele-pokstams-pups-retro-fart?id=234899756",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "K-toys pagalvėlė pokštams „pups Retro Fart Gag“ 15 cm, spalvingas pokštas, vakarėlio pakuotė, 1 vnt.",
+   "n": 85,
+   "stage": 5,
+   "inStage": 5
+  },
+  {
+   "id": "pigu:259950267",
+   "name": "Milžiniškas 180 cm pliušinis meškinas",
+   "manufacturer": "MyTeddyWorld",
+   "seller": "Pro Baltic",
+   "priceCents": 25678,
+   "images": [
+    "assets/products/259950267_1.jpg",
+    "assets/products/259950267_2.jpg"
+   ],
+   "proof": "assets/proofs/259950267.jpg",
+   "sourceUrl": "https://pigu.lt/lt/minksti-pliusiniai-zaislai/milziniskas-meskinas-180-cm-minkstas-pliusinis-zaislas?id=259950267",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Milžiniškas 180 cm pliušinis meškinas Xxl",
+   "n": 86,
+   "stage": 5,
+   "inStage": 6
+  },
+  {
+   "id": "pigu:245371736",
+   "name": "Netikra stora barzda „Korifėjus“",
+   "manufacturer": "Fiestas Guirca",
+   "seller": "EasyShop",
+   "priceCents": 2699,
+   "images": [
+    "assets/products/245371736_1.jpg",
+    "assets/products/245371736_2.jpg"
+   ],
+   "proof": "assets/proofs/245371736.jpg",
+   "sourceUrl": "https://pigu.lt/lt/dovanos-sventine-atributika/sventine-atributika/karnavaliniai-kostiumai/netikra-barzda-korifejus-stora-juoda?id=245371736",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Netikra barzda KORIFĖJUS, stora, juoda, juoda",
+   "n": 87,
+   "stage": 5,
+   "inStage": 7
+  },
+  {
+   "id": "senukai:13n2p",
+   "name": "Fotoepiliatorius Braun Silk-Expert Mini",
+   "manufacturer": "Braun",
+   "seller": "Senukai.lt",
+   "priceCents": 20600,
+   "images": [
+    "assets/products/13n2p_1.jpg",
+    "assets/products/13n2p_2.jpg"
+   ],
+   "proof": "assets/proofs/13n2p.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/fotoepiliatorius-braun-silk-expert-mini-pl1100-ipl/13n2p",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Fotoepiliatorius Braun Silk-Expert Mini PL1100 IPL",
+   "n": 88,
+   "stage": 5,
+   "inStage": 8
+  },
+  {
+   "id": "pigu:253249522",
+   "name": "Audros barometras „Storm Glass“",
+   "manufacturer": "MikaMax",
+   "seller": "Kouket",
+   "priceCents": 2924,
+   "images": [
+    "assets/products/253249522_1.jpg",
+    "assets/products/253249522_2.jpg"
+   ],
+   "proof": "assets/proofs/253249522.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/mazas-audros-barometras-lasas-storm-glass?id=253249522",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Mažas audros barometras \"lašas\" - \"storm Glass\"",
+   "n": 89,
+   "stage": 5,
+   "inStage": 9
+  },
+  {
+   "id": "pigu:264455311",
+   "name": "Makiažo staliukas su LED veidrodžiu",
+   "manufacturer": "Fodymski",
+   "seller": "ForYourHome",
+   "priceCents": 13400,
+   "images": [
+    "assets/products/264455311_1.jpg",
+    "assets/products/264455311_2.jpg"
+   ],
+   "proof": "assets/proofs/264455311.jpg",
+   "sourceUrl": "https://pigu.lt/lt/baldai-ir-namu-interjeras/miegamojo-baldai/kosmetiniai-staliukai/tualetinis-staliukas-makiazui-ir-sukuosenai-su-led?id=264455311",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Tualetinis staliukas makiažui ir šukuosenai su LED veidrodžiu, glamūrinio stiliaus, modernus, loft stiliaus",
+   "n": 90,
+   "stage": 5,
+   "inStage": 10
+  },
+  {
+   "id": "pigu:250247222",
+   "name": "Varlė mechanikas su raktu",
+   "manufacturer": "Art-Pol",
+   "seller": "Marketon",
+   "priceCents": 3523,
+   "images": [
+    "assets/products/250247222_1.jpg",
+    "assets/products/250247222_2.jpg"
+   ],
+   "proof": "assets/proofs/250247222.jpg",
+   "sourceUrl": "https://pigu.lt/lt/baldai-ir-namu-interjeras/namu-interjeras/interjero-detales/dekoratyvine-varle-mechanikas-su-raktu-juokinga-dovana?id=250247222",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Dekoratyvinė Varlė Mechanikas su Raktu – Juokinga Dovana",
+   "n": 91,
+   "stage": 5,
+   "inStage": 11
+  },
+  {
+   "id": "senukai:nt5w",
+   "name": "Sintezatorius Casio CT-S100",
+   "manufacturer": "Casio",
+   "seller": "Senukai.lt",
+   "priceCents": 12530,
+   "images": [
+    "assets/products/nt5w_1.jpg",
+    "assets/products/nt5w_2.jpg"
+   ],
+   "proof": "assets/proofs/nt5w.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/sintezatorius-casio-ct-s100-balta-sp-juoda-sp/nt5w",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Sintezatorius Casio CT-S100, balta sp./juoda sp.",
+   "n": 92,
+   "stage": 5,
+   "inStage": 12
+  },
+  {
+   "id": "pigu:65577003",
+   "name": "Prijuostė „Kulinaro pavojus“",
+   "manufacturer": "Froster",
+   "seller": "EasyShop",
+   "priceCents": 3899,
+   "images": [
+    "assets/products/65577003_1.jpg"
+   ],
+   "proof": "assets/proofs/65577003.jpg",
+   "sourceUrl": "https://pigu.lt/lt/virtuves-buities-apyvokos-prekes/virtuves-ir-stalo-reikmenys/virtuviniai-ranksluosciai-pirstines-prijuostes/froster?id=65577003",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Kulinaro Pavojus prijuostė – juokinga dovana vyrui",
+   "n": 93,
+   "stage": 5,
+   "inStage": 13
+  },
+  {
+   "id": "senukai:173wl",
+   "name": "Hamakas Ticket To The Moon Travel King",
+   "manufacturer": "Ticket To The Moon",
+   "seller": "Senukai.lt",
+   "priceCents": 11590,
+   "images": [
+    "assets/products/173wl_1.jpg",
+    "assets/products/173wl_2.jpg"
+   ],
+   "proof": "assets/proofs/173wl.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/hamakas-ticket-to-the-moon-travel-king-zalia-sp-320-cm/173wl",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Hamakas Ticket To The Moon Travel King, žalia sp., 320 cm",
+   "n": 94,
+   "stage": 5,
+   "inStage": 14
+  },
+  {
+   "id": "pigu:253255622",
+   "name": "Galilėjaus termometras",
+   "manufacturer": "OOTB",
+   "seller": "Marketon",
+   "priceCents": 4827,
+   "images": [
+    "assets/products/253255622_1.jpg",
+    "assets/products/253255622_2.jpg"
+   ],
+   "proof": "assets/proofs/253255622.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/galilejaus-termometras-moksline-dekoracija-namams?id=253255622",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Galilėjaus termometras: mokslinis eksperimentas ir namų puošmena",
+   "n": 95,
+   "stage": 5,
+   "inStage": 15
+  },
+  {
+   "id": "pigu:236742681",
+   "name": "Antis su viduriniu pirštu „Duck You“",
+   "manufacturer": "Dongyang Yongyu",
+   "seller": "Marketon",
+   "priceCents": 7711,
+   "images": [
+    "assets/products/236742681_1.jpg",
+    "assets/products/236742681_2.jpg"
+   ],
+   "proof": "assets/proofs/236742681.jpg",
+   "sourceUrl": "https://pigu.lt/lt/baldai-ir-namu-interjeras/namu-interjeras/interjero-detales/qobobo-antis-su-viduriniu-pirstu-antis-duck?id=236742681",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Qobobo antis su viduriniu pirštu, antis \"duck You\", juokinga statulėlė iš dervos, biuro dekoracija - juokingos dovanos",
+   "n": 96,
+   "stage": 5,
+   "inStage": 16
+  },
+  {
+   "id": "senukai:15x0q",
+   "name": "Vidaus fontanas su LED apšvietimu",
+   "manufacturer": "Neįvardytas",
+   "seller": "Senukai.lt",
+   "priceCents": 5190,
+   "images": [
+    "assets/products/15x0q_1.jpg",
+    "assets/products/15x0q_2.jpg"
+   ],
+   "proof": "assets/proofs/15x0q.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/fontanas-dekoratyvinis-vidaus-fontanas-su-led-apsvietimu-20-5-cm-x-18-cm-x-27-cm-ruda-sp-pilka-sp/15x0q",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Fontanas \"Dekoratyvinis vidaus fontanas\" su LED apšvietimu, 20.5 cm x 18 cm x 27 cm, ruda sp./pilka sp.",
+   "n": 97,
+   "stage": 5,
+   "inStage": 17
+  },
+  {
+   "id": "senukai:skuz",
+   "name": "Vežimėlis gyvūnams vežti Flamingo Anda",
+   "manufacturer": "Flamingo",
+   "seller": "Senukai.lt",
+   "priceCents": 7090,
+   "images": [
+    "assets/products/skuz_1.jpg",
+    "assets/products/skuz_2.jpg"
+   ],
+   "proof": "assets/proofs/skuz.jpg",
+   "sourceUrl": "https://www.senukai.lt/p/vezimelis-gyvunams-vezti-flamingo-anda-519574-81-5-cm-x-46-cm-x-98-cm/skuz",
+   "sourceName": "senukai.lt",
+   "sourceTitle": "Vežimėlis gyvūnams vežti Flamingo Anda 519574, 81.5 cm x 46 cm x 98 cm",
+   "n": 98,
+   "stage": 5,
+   "inStage": 18
+  },
+  {
+   "id": "pigu:267700036",
+   "name": "Nešiojamas vyno šaldytuvas „Solustre“",
+   "manufacturer": "Solustre",
+   "seller": "Pardomi Co.",
+   "priceCents": 5899,
+   "images": [
+    "assets/products/267700036_1.jpg",
+    "assets/products/267700036_2.jpg"
+   ],
+   "proof": "assets/proofs/267700036.jpg",
+   "sourceUrl": "https://pigu.lt/lt/buitine-technika-ir-elektronika/saldytuvai-saldikliai/vyno-saldytuvai/vyno-saldytuvas-elektrinis-nesiojamas-izoliacinis-skardiniu-ir-buteliu-ausintuvas?id=267700036",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Vyno šaldytuvas Elektrinis nešiojamas izoliacinis skardinių ir butelių aušintuvas Solustre",
+   "n": 99,
+   "stage": 5,
+   "inStage": 19
+  },
+  {
+   "id": "pigu:249541873",
+   "name": "Birdybox paukščių garsiakalbis",
+   "manufacturer": "Relaxound",
+   "seller": "Differt Trading Ltd.",
+   "priceCents": 6999,
+   "images": [
+    "assets/products/249541873_1.jpg",
+    "assets/products/249541873_2.jpg"
+   ],
+   "proof": "assets/proofs/249541873.jpg",
+   "sourceUrl": "https://pigu.lt/lt/originalios-dovanos/kitos-originalios-dovanos/birdybox-judesio-jutiklio-garsiakalbis-su-pauksciu-ciulbejimu?id=249541873",
+   "sourceName": "pigu.lt",
+   "sourceTitle": "Birdybox judesio jutiklio garsiakalbis su paukščių čiulbėjimu, bronzinis",
+   "n": 100,
+   "stage": 5,
+   "inStage": 20
+  }
+ ]
+}

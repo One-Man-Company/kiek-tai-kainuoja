@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Žaidėjas · Kiek tai kainuoja?!</title>
+  <meta name="theme-color" content="#0b0d15">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ffcb45'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-size='38' font-weight='900' text-anchor='middle' fill='%230b0d15'%3E€%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="play-body">
+  <div class="timer-badge off" id="timerBadge" aria-live="off" aria-label="Laikas">
+    <span class="num" id="timerNum">20</span>
+    <span class="unit">SEK.</span>
+  </div>
+
+  <main class="play-wrap">
+    <header class="play-top">
+      <a class="logo" href="index.html" aria-label="Kiek tai kainuoja?!">
+        <span class="logo-mark">€</span>
+        <span>Kiek tai kainuoja?!</span>
+      </a>
+      <span class="play-room" id="roomLabel"></span>
+    </header>
+
+    <div id="connBanner" class="timeup-note hidden" role="status" style="margin-bottom:10px">Jungiamasi iš naujo… Palaukite.</div>
+
+    <!-- Join / name only -->
+    <section id="joinPanel" class="card p-card join-panel">
+      <span class="kicker">Žaidėjo įėjimas</span>
+      <h1 class="p-title" id="joinTitle">Įvesk savo vardą</h1>
+      <p class="p-sub" id="joinSub">Ir viskas — daugiau jokių registracijų. Tada spėsi kiekvieno daikto kainą.</p>
+      <form id="joinForm" autocomplete="off" novalidate>
+        <label class="field-label" for="nameInput">Vardas</label>
+        <input class="input input-lg" id="nameInput" name="name" maxlength="22" placeholder="Pvz. Lukas" autocomplete="given-name" enterkeyhint="go" autocapitalize="words" aria-describedby="joinError">
+        <div class="field-error" id="joinError" role="alert"></div>
+        <button class="btn btn-primary btn-lg btn-block" type="submit" id="joinBtn">Prisijungti →</button>
+      </form>
+      <div class="join-status" id="joinStatus" role="status">Jungiamasi prie kambario…</div>
+    </section>
+
+    <!-- In-game views -->
+    <section id="statePanel" class="hidden">
+      <div id="viewLobby" class="p-card p-card-lobby hidden">
+        <span class="kicker">Kambarys <span id="lobbyRoomInline"></span></span>
+        <div class="waiting-box">
+          <div class="waiting-emoji">🙌</div>
+          <h2 id="lobbyHello">Prisijungei!</h2>
+          <p>Laukiam, kol organizatorius pradės žaidimą.</p>
+        </div>
+        <div class="lb-title"><h3>Prisijungę žaidėjai</h3><span class="chip" id="lobbyCount">0</span></div>
+        <div class="p-lb-list" id="lobbyPlayers"></div>
+      </div>
+
+      <div id="viewQuestion" class="hidden"></div>
+      <div id="viewReveal" class="hidden"></div>
+      <div id="viewBreak" class="hidden"></div>
+      <div id="viewFinal" class="hidden"></div>
+    </section>
+
+    <footer class="footer-tiny">Kainos ir nuotraukos iš pigu.lt ir senukai.lt · patikrinta 2026-12-30</footer>
+  </main>
+
+  <script src="vendor/mqtt.min.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/play.js"></script>
+</body>
+</html>
